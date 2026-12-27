@@ -23,7 +23,7 @@ flowchart TD
     Radio[Music and ambience players] --> Audio
 ```
 
-The title-screen development build adds an application session that owns the radio and discovery profile across screens, and a mode registry with stable IDs, scene references, implementation status and fixed prerequisite firework IDs. Free Play can be entered or left without reconstructing the music players. The registry and navigation are in place for future modes; UFO Defense and Career gameplay have yet to be implemented.
+The title screen uses an application session that owns the radio and discovery profile across screens, and a mode registry with stable IDs, scene references, implementation status and fixed prerequisite firework IDs. Free Play can be entered or left without reconstructing the music players. UFO Defense shares rocket travel, rendering budgets and audio playback with Free Play. Only Free Play records discoveries. The mode registry checks ownership of the original ten rewards so adding another firework later won’t move the unlock target.
 
 ## Rendering and resource management
 

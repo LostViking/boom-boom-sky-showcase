@@ -49,15 +49,27 @@ Each variety has a distinct visual identity. The mythical creatures are animated
   </tr>
   <tr>
     <td width="50%"><a href="media/radio.png"><img src="media/radio.png" alt="Radio panel with music transport controls and three independent volume sliders"></a><br><strong>Midnight Radio</strong></td>
-    <td width="50%"><a href="media/title-screen.png"><img src="media/title-screen.png" alt="Title screen displaying Free Play and progression-locked UFO Defense"></a><br><strong>Title screen development preview</strong></td>
+    <td width="50%"><a href="media/title-screen.png"><img src="media/title-screen.png" alt="Title screen with active Play buttons for Free Play and UFO Defense"></a><br><strong>Both modes unlocked</strong></td>
   </tr>
 </table>
 
-### A growing game
+### UFO Defense · v0.8.0
 
-The approved v0.7.0 milestone includes the Observatory and all fifteen fireworks. A newer local development build implements the illustrated title screen, a reusable mode registry, home navigation and continuous music between screens. It awaits physical Android approval.
+Discover all ten hidden fireworks in Free Play to unlock UFO Defense. Defend five buildings, repair damaged ones with a Special firework, or take aim at the saucer itself.
 
-**UFO Defense** has a title card and progression gate based on the ten existing discoveries. Its gameplay is planned. **Career** is also a future mode.
+#### Intercept a bomb
+
+Launch a Standard firework ahead of the falling bomb. When the burst catches it, the building below stays safe and the score jumps by 100.
+
+![A Standard firework bursts in the path of a falling bomb, intercepting it above the skyline.](media/ufo-intercept.gif)
+
+#### Trigger a Scatter Burst
+
+A Grand firework knocks 10 points off the UFO’s shield. Watch the saucer move to the center and fire back with five lights, one for each lane.
+
+![A golden Grand firework hits the shield. The UFO launches five glowing projectiles that spread out over the buildings.](media/ufo-scatter-burst.gif)
+
+Players can pause, leave and resume a challenge. Defeating the UFO triggers Plasma Finale, the saucer’s destruction animation. I playtested both Scatter Burst and Plasma Finale on Android, including the revised finale sound.
 
 ## How it works
 
